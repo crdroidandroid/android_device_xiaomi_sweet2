@@ -12,7 +12,7 @@
   {
     "repository": "crdroidandroid/android_kernel_xiaomi_sm6150",
     "target_path": "kernel/xiaomi/sm6150",
-    "branch": "17.0-sweet2"
+    "branch": "17.0-sweet2-backup"
   },
   {
     "repository": "crdroidandroid/proprietary_vendor_xiaomi_sm6150-common",
